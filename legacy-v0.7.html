@@ -112,7 +112,7 @@ $("deleteBtn").onclick=()=>{const id=$("itemId").value;if(id&&confirm("Delete th
 window.tweEdit=id=>openModal(garments.find(g=>g.id===id)||{});window.tweWear=id=>{const g=garments.find(x=>x.id===id);if(g){g.wears=(Number(g.wears)||0)+1;persist()}};
 ["search","categoryFilter","colourFilter","brandFilter","seasonFilter","sortFilter"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",renderWardrobe));
 const men=["Old Money","Smart Casual","Casual","Starboy","Streetwear","Minimalist","Preppy","Dark Academia","Gorpcore","Y2K","Grunge","Quiet Luxury"],women=["Old Money","Clean Girl","Coquette","Streetwear","Minimalist","Y2K","Dark Academia","Quiet Luxury","Preppy","Casual","Smart Casual"];
-if(!Array.isArray(dna.aesthetics)||!dna.aesthetics.length){const legacy=[...men,...women].find(x=>x.toLowerCase()===String(dna.aesthetic||"Quiet Luxury").toLowerCase())||"Quiet Luxury";dna.aesthetic=legacy;dna.aesthetics=[legacy];dna.menAesthetics=men.includes(legacy)?[legacy]:[];dna.womenAesthetics:women.includes(legacy)&&!men.includes(legacy)?[legacy]:[]}
+if(!Array.isArray(dna.aesthetics)||!dna.aesthetics.length){const legacy=[...men,...women].find(x=>x.toLowerCase()===String(dna.aesthetic||"Quiet Luxury").toLowerCase())||"Quiet Luxury";dna.aesthetic=legacy;dna.aesthetics=[legacy];dna.menAesthetics=men.includes(legacy)?[legacy]:[];dna.womenAesthetics=women.includes(legacy)&&!men.includes(legacy)?[legacy]:[]}
 let mixWeights={},latest=[],compareSelection=[];
 function styleChecks(id,arr,prefix){$(id).innerHTML=arr.map(s=>'<label><input type="checkbox" name="'+prefix+'" value="'+esc(s)+'"> '+esc(s)+'</label>').join("")}
 styleChecks("menStyles",men,"menStyle");styleChecks("womenStyles",women,"womenStyle");
