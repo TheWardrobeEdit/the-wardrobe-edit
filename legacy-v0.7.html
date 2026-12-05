@@ -161,6 +161,6 @@ $("saveDna").onclick=()=>{dna={aesthetic:$("dnaAesthetic").value,silhouette:$("d
 $("exportBtn").onclick=()=>{const data={twe_wardrobe:garments,twe_plans:plans,twe_wishes:wishes,twe_savedLooks:savedLooks,twe_dna:dna,twe_history:history,twe_disliked:disliked,twe_feedback:feedback};const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="the-wardrobe-edit-backup.json";a.click();URL.revokeObjectURL(url)};
 function renderAll(){populateBrands();renderDashboard();renderWardrobe();renderAnalytics();renderPlans();renderWishes();renderSaved();populateManual();loadDna();renderLearnedProfile()}
 function renderPlansAndWishes(){renderPlans();renderWishes()}
-renderAll();showPage("dashboard");
+async function refreshUploadedGarmentImages(){let changed=false;for(const garment of garments){if(!garment.imagePath)continue;try{const signed=await window.tweSupabase.storage.from("wardrobe-images").createSignedUrl(garment.imagePath,31536000);if(!signed.error&&signed.data&&signed.data.signedUrl){garment.image=signed.data.signedUrl;changed=true}}catch(error){console.warn("Could not refresh garment image URL:",error)}}if(changed)localStorage.setItem("twe_wardrobe",JSON.stringify(garments))}refreshUploadedGarmentImages().finally(()=>{renderAll();showPage("dashboard")});
 }).catch(error=>console.error("The Wardrobe Edit failed to initialise:",error));
 </script></body></html>
