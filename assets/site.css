@@ -61,3 +61,38 @@ h1 em{font-style:italic;color:#827664}
 .footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .hidden{display:none!important}
 @media(max-width:760px){.shell{width:min(100% - 30px,1220px)}.hero{grid-template-columns:1fr;padding:52px 0;gap:28px}.showcase{min-height:340px}.features,.grid{grid-template-columns:1fr}.feature{border-right:0;border-bottom:1px solid var(--line);margin:0;padding:22px 0}.feature:last-child{border:0}.navlinks{gap:8px}.navlinks .text-link{display:none}.dash-head{align-items:flex-start;flex-direction:column}.auth-wrap{grid-template-columns:1fr;padding:28px 0}.auth-wrap:before{min-height:220px;padding:22px;font-size:28px}.auth-card{padding:25px}.topbar{height:72px}.brand strong{font-size:18px}.auth-wrap{min-height:auto}}
+
+
+/* Public site: dark luxury identity with menswear-led editorial imagery */
+:root{color-scheme:dark;--ivory:#eee7d9;--stone:#28231c;--taupe:#a18b67;--charcoal:#171715;--ink:#090909;--line:#49391f;--muted:#b3aa98}
+body{background:radial-gradient(ellipse at 80% 0%,#76531e2b,transparent 38%),#090909!important;color:#f3eee3!important}
+a{color:#f0d27a}
+.topbar{border-color:#49391f!important}
+.brand{color:#f4ecdc!important}.brand small{color:#d6ad45!important}.brand strong{color:#f4ecdc!important}
+.btn{background:linear-gradient(135deg,#f0d27a,#b98527)!important;color:#171108!important;border:1px solid #e2bd5b!important;border-radius:3px!important}
+.btn:hover{background:linear-gradient(135deg,#ffe49a,#c99735)!important}
+.btn.secondary,.btn.ghost{background:transparent!important;color:#f0e8d8!important;border-color:#73551e!important}
+.hero{position:relative}
+.eyebrow{color:#e0b84f!important}
+h1,h2,h3{color:#f4ecdc!important}
+h1 em{color:#e0b84f!important}
+.lead{color:#c0b7a6!important}
+.showcase{background:linear-gradient(180deg,#09090922,#090909d9),url('https://images.unsplash.com/photo-1791005261574-2e57464c80e9?auto=format&fit=crop&fm=jpg&q=85&w=1800') center 34%/cover!important;border:1px solid #73551e!important;box-shadow:0 24px 60px #0009!important}
+.showcase:after{background:linear-gradient(180deg,#09090920 0%,#09090908 35%,#090909c9 100%)!important}
+.showcase-top,.showcase-foot,.showcase .eyebrow{color:#f4ecdc!important}
+.look-piece{border-color:#d6ad4570!important;background:#09090975!important;color:#f4ecdc!important}
+.features{border-color:#49391f!important}
+.feature{border-color:#49391f!important}
+.feature .num{color:#d6ad45!important}
+.feature h3{color:#f4ecdc!important}
+.feature p,.muted{color:#b3aa98!important}
+.auth-wrap:before{background:linear-gradient(0deg,#090909d9,#09090915 75%),url('https://images.unsplash.com/photo-1722627607809-02e3bb9c625c?auto=format&fit=crop&fm=jpg&q=85&w=1600') center 32%/cover!important;border:1px solid #73551e}
+.auth-card{background:linear-gradient(145deg,#1a1813,#11110f)!important;border:1px solid #73551e!important;box-shadow:0 22px 65px #0009!important;color:#f3eee3!important}
+.auth-card h1{color:#f4ecdc!important}
+.field label{color:#c0b7a6!important}
+.field input{background:#090909!important;border:1px solid #594522!important;color:#f3eee3!important}
+.field input:focus{border-color:#d6ad45!important;box-shadow:0 0 0 3px #d6ad4525!important}
+.auth-foot{color:#b3aa98!important}.auth-foot a{color:#f0d27a!important}
+.notice{background:#211b12!important;border:1px solid #73551e!important;color:#d8cdb9!important}
+.footer{border-color:#49391f!important;color:#a99f8d!important}
+@media(max-width:760px){.showcase{min-height:340px}.auth-wrap:before{min-height:220px;background-position:center 30%!important}}

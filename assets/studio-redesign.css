@@ -57,3 +57,58 @@ h2,h3,.section-head h2,.outfit h3{font-family:'Playfair Display',Georgia,serif!i
 #page-shopping .panel{background:#fbf9f4!important}
 @media(max-width:850px){.sidebar{background:#e6dfd3!important}.top{padding:18px;min-height:135px;background-position:65% center}main{padding:16px 12px!important}#page-dashboard:before,#page-wardrobe:before,#page-outfits:before,#page-analytics:before,#page-planner:before,#page-shopping:before,#page-saved:before,#page-style:before{height:115px}#page-dashboard:before{height:150px}}
 @media(max-width:520px){.top{padding:16px;min-height:145px}.top h1{font-size:27px!important}.stats{gap:8px}.panel{padding:15px!important}.item-visual{height:112px}}
+
+
+/* Luxury black, gold and oxblood correction */
+:root{color-scheme:dark;--bg:#090909;--panel:#141310;--panel2:#1d1a14;--line:#49391f;--text:#f3eee3;--muted:#b3aa98;--gold:#d6ad45;--gold2:#f1d27a;--red:#6f1826;--ivory:#eee7d9;--stone:#29251e;--taupe:#9a8b72;--charcoal:#171715;--ink:#090909}
+html,body{background:#090909!important;color:#f3eee3!important;color-scheme:dark!important}
+body{background:radial-gradient(ellipse at 78% 0%,#76531e26,transparent 38%),linear-gradient(135deg,#090909,#11100d 60%,#0b090a)!important}
+.sidebar{background:linear-gradient(180deg,#11100d,#090909)!important;border-right:1px solid #49391f!important}
+.brand small,.eyebrow{color:#e0b84f!important}
+.brand strong{color:#f3eee3!important}
+.nav button{color:#b3aa98!important;border-radius:3px!important}
+.nav button.active,.nav button:hover{background:#241c12!important;color:#f5d77d!important;box-shadow:inset 3px 0 #d6ad45!important}
+.side-note{color:#9d9586!important;border-color:#49391f!important}
+.top{background:linear-gradient(90deg,#090909f5 0%,#090909d9 43%,#09090940 100%),url('https://images.unsplash.com/photo-1791005261574-2e57464c80e9?auto=format&fit=crop&fm=jpg&q=80&w=1800') center 34%/cover!important;border:1px solid #49391f!important;min-height:185px!important}
+.top h1{color:#f6f0e4!important}
+.sub,.muted{color:#b3aa98!important}
+.btn{background:#211b12!important;border:1px solid #73551e!important;color:#f2e9d8!important;border-radius:3px!important}
+.btn:hover{border-color:#e0b84f!important}
+.btn.primary{background:linear-gradient(135deg,#f0d27a,#b98527)!important;color:#171108!important;border-color:#e2bd5b!important;font-weight:700!important}
+.btn.danger{color:#e3a0a0!important;border-color:#6f3030!important}
+.stat,.panel,.item,.outfit{background:linear-gradient(145deg,#181713,#11110f)!important;border:1px solid #49391f!important;border-radius:4px!important;box-shadow:0 12px 30px #0007!important;color:#f3eee3!important}
+.stat .num,.score{color:#f0cd70!important}
+.stat .label,.field label{color:#b3aa98!important}
+h2,h3,.section-head h2,.outfit h3{color:#f4ecdc!important}
+.toolbar input,.toolbar select,.field input,.field select,.field textarea,.control select{background:#0d0d0c!important;color:#f3eee3!important;border:1px solid #594522!important;border-radius:3px!important}
+.control{background:#191610!important;border:1px solid #49391f!important;border-radius:3px!important}
+.control label{color:#e0bd67!important}
+.pills label{background:#201b13!important;border:1px solid #594522!important;color:#e8dfce!important;border-radius:3px!important}
+.pills input{accent-color:#d6ad45!important}
+.item-visual{background:linear-gradient(145deg,#3b2b16,#17120d)!important;color:#f0d27a!important}
+.item-body{background:#141310!important}
+.tag{color:#f0d27a!important;border-color:#73551e!important;border-radius:2px!important}
+.outfit{background:linear-gradient(120deg,#1c1912,#11110f)!important}
+.piece,.rating{background:#0d0d0c!important;border:1px solid #49391f!important;color:#b3aa98!important;border-radius:3px!important}
+.rating b{color:#f0cd70!important}
+.notice{background:#211b12!important;border:1px solid #73551e!important;color:#d8cdb9!important}
+.empty{color:#b3aa98!important;border-color:#73551e!important}
+.rowline{border-color:#49391f!important}
+.bar{background:#332b1d!important}.bar span{background:linear-gradient(90deg,#9d6c20,#f0d27a)!important}
+.modal-back{background:#000d!important}
+.modal{background:#141310!important;border:1px solid #73551e!important;border-radius:4px!important;color:#f3eee3!important}
+.modal-head h2{color:#f4ecdc!important}
+/* Keep section headers purposeful: only the key menswear pages get photography. */
+#page-dashboard:before,#page-wardrobe:before,#page-outfits:before,#page-analytics:before,#page-planner:before,#page-shopping:before,#page-saved:before,#page-style:before{content:"";display:block;height:104px;margin:0 0 18px;border:1px solid #49391f;border-radius:3px;background:linear-gradient(110deg,#211a10,#100f0d 65%,#32101a);position:relative}
+#page-dashboard:before{height:190px;background-image:linear-gradient(90deg,#090909d9 0%,#09090955 60%,#09090915),url('https://images.unsplash.com/photo-1791005261574-2e57464c80e9?auto=format&fit=crop&fm=jpg&q=80&w=1800');background-position:center 34%;background-size:cover}
+#page-wardrobe:before{background-image:linear-gradient(90deg,#090909d9,#09090930),url('https://images.unsplash.com/photo-1722627607809-02e3bb9c625c?auto=format&fit=crop&fm=jpg&q=80&w=1500');background-position:center 32%;background-size:cover}
+#page-outfits:before{background-image:linear-gradient(90deg,#090909d9,#09090925),url('https://images.unsplash.com/photo-1764593008609-f14c9e4edfa1?auto=format&fit=crop&fm=jpg&q=80&w=1500');background-position:center 30%;background-size:cover}
+#page-shopping:before{background-image:linear-gradient(90deg,#090909d9,#09090930),url('https://images.unsplash.com/photo-1722627607809-02e3bb9c625c?auto=format&fit=crop&fm=jpg&q=80&w=1500');background-position:center 35%;background-size:cover}
+#page-analytics:before,#page-planner:before,#page-saved:before,#page-style:before{background-image:linear-gradient(110deg,#251b10,#11100e 65%,#34121b)}
+#page-dashboard .stats .stat:first-child{background:linear-gradient(145deg,#2b2111,#17130d)!important}
+#page-dashboard .panel h2{font-size:24px}
+#page-outfits .panel>.section-head{align-items:flex-start}
+#page-outfits .outfit{box-shadow:0 10px 28px #0008}
+#page-style .panel,#page-shopping .panel{background:linear-gradient(145deg,#181713,#11110f)!important}
+@media(max-width:850px){.sidebar{background:#0c0b0a!important}.top{padding:18px;min-height:145px!important;background-position:62% 35%!important}main{padding:16px 12px!important}#page-dashboard:before{height:150px}#page-wardrobe:before,#page-outfits:before,#page-analytics:before,#page-planner:before,#page-shopping:before,#page-saved:before,#page-style:before{height:90px}}
+@media(max-width:520px){.top{padding:16px;min-height:135px!important}.top h1{font-size:27px!important}.stats{gap:8px}.panel{padding:15px!important}.item-visual{height:112px}}
