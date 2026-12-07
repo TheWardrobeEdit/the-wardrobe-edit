@@ -243,3 +243,8 @@ h2,h3,.section-head h2,.outfit h3{color:#f4ecdc!important}
 .outfit-discovery-note{font-size:11px;color:var(--muted);margin:8px 0}
 @media(max-width:850px){.item-visual{height:255px!important;min-height:255px!important}}
 @media(max-width:560px){.item-visual{height:225px!important;min-height:225px!important}.crop-toolbar{align-items:stretch}.crop-toolbar label{width:100%;justify-content:space-between}.crop-toolbar input[type=range]{flex:1}}
+
+.outfit-alternatives{margin-top:12px;padding:12px;background:var(--panel2);border:1px solid var(--line)}
+.outfit-alternatives h4{margin:0 0 8px;font:500 17px Georgia,serif}
+.outfit-alternatives .rowline{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.outfit-alternatives .rowline span{flex:1;min-width:150px}
