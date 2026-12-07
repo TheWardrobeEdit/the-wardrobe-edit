@@ -224,3 +224,22 @@ h2,h3,.section-head h2,.outfit h3{color:#f4ecdc!important}
   .shopping-section-head{align-items:flex-start;flex-direction:column}
   .crop-editor{padding:10px}
 }
+
+
+/* Next-generation garment photography and styling studio */
+.item-visual{height:290px!important;min-height:290px!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:14px!important;overflow:hidden!important;background:#e9e5dc!important}
+.item-visual img{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important}
+.crop-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:10px 0}
+.crop-toolbar label{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--muted)}
+.crop-toolbar select{min-width:115px}
+.crop-toolbar input[type=range]{width:105px}
+#cropCanvas{display:block;width:100%;max-height:620px;height:auto;object-fit:contain;background:#171613;border:1px solid var(--line);touch-action:none;cursor:crosshair}
+.crop-editor{padding:15px;background:var(--panel2);border:1px solid var(--line);border-radius:5px}
+.styling-mode-panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:14px 0;padding:14px;border:1px solid var(--line);background:var(--panel2)}
+.styling-mode-panel label{display:flex;flex-direction:column;gap:6px;font-size:11px;color:var(--muted)}
+.style-dna-advanced{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:12px;padding:14px;border:1px solid var(--line);background:var(--panel2)}
+.outfit-score-extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:7px;margin-top:10px}
+.outfit-score-extra .rating{padding:8px;border:1px solid var(--line);font-size:11px;display:flex;justify-content:space-between}
+.outfit-discovery-note{font-size:11px;color:var(--muted);margin:8px 0}
+@media(max-width:850px){.item-visual{height:255px!important;min-height:255px!important}}
+@media(max-width:560px){.item-visual{height:225px!important;min-height:225px!important}.crop-toolbar{align-items:stretch}.crop-toolbar label{width:100%;justify-content:space-between}.crop-toolbar input[type=range]{flex:1}}
