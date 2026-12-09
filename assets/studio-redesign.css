@@ -248,3 +248,14 @@ h2,h3,.section-head h2,.outfit h3{color:#f4ecdc!important}
 .outfit-alternatives h4{margin:0 0 8px;font:500 17px Georgia,serif}
 .outfit-alternatives .rowline{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .outfit-alternatives .rowline span{flex:1;min-width:150px}
+
+/* Focused full-screen crop step shown immediately after selecting a photo */
+.crop-editor.crop-now{position:fixed!important;inset:0!important;z-index:100000!important;display:flex!important;flex-direction:column!important;overflow:auto!important;padding:20px!important;background:#111!important;border:0!important;border-radius:0!important;box-shadow:0 0 0 100vmax #090909!important}
+.crop-editor.crop-now .crop-editor-head{position:sticky;top:0;background:#111;z-index:2;padding:8px 0}
+.crop-editor.crop-now #cropCanvas{width:auto!important;max-width:min(100%,900px)!important;max-height:58vh!important;object-fit:contain!important;align-self:center}
+.crop-editor.crop-now .crop-toolbar{display:flex!important;flex-wrap:wrap!important;align-items:center;gap:12px}
+.crop-editor.crop-now #useCroppedPhoto{order:-1;min-width:140px}
+.crop-editor.crop-now>p{max-width:900px}
+.item-visual{height:290px!important;min-height:290px!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;padding:14px!important}
+.item-visual img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:50% 50%!important;transform:none!important}
+@media(max-width:650px){.item-visual{height:230px!important;min-height:230px!important}.crop-editor.crop-now{padding:12px!important}.crop-editor.crop-now #cropCanvas{max-height:52vh!important}}
